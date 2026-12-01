@@ -403,6 +403,15 @@
         "null"
       ]
     },
+    "image_work_data_ticks": {
+      "description": "Virtual ticks of one image output DMA, in place of the body's timing.",
+      "format": "uint64",
+      "minimum": 0,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
     "loader_image": {
       "anyOf": [
         {
@@ -427,6 +436,15 @@
         "type": "string"
       },
       "type": "array"
+    },
+    "raw_readback_ticks": {
+      "description": "Virtual ticks of one RAW readback, in place of the body's still\nreadout timing; movie readout reads a smaller frame.",
+      "format": "uint64",
+      "minimum": 0,
+      "type": [
+        "integer",
+        "null"
+      ]
     },
     "run_to_rec": {
       "description": "Run to REC before returning. Omitted, true; false returns before the\nfirst instruction with the power-on holds applied.",
